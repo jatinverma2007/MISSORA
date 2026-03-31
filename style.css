@@ -856,10 +856,14 @@ button {
 
 .social-links {
     display: flex;
-    gap: var(--spacing-3);
+    flex-direction: column;
+    gap: var(--spacing-2);
 }
 
 .social-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
     color: #999;
 }
 
