@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MISSORA | Luxury Women's Fashion</title>
+    <meta name="description"
+        content="Discover premium, minimal luxury fashion for the modern, confident woman. Wear your confidence with MISSORA.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <!-- Icons (Lucide) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- 1. Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-mobile-toggle" id="mobile-toggle">
+                <i data-lucide="menu"></i>
+            </div>
+            <a href="#" class="nav-logo">MISSORA</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#new-arrivals">New Arrivals</a></li>
+                <li><a href="#collections">Collections</a></li>
+                <li><a href="#best-sellers">Best Seller</a></li>
+                <li><a href="#offers">Offers</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-icons">
+                <a href="#" aria-label="Search"><i data-lucide="search"></i></a>
+                <a href="#" aria-label="Wishlist"><i data-lucide="heart"></i></a>
+                <a href="#" aria-label="Cart" class="cart-icon"><i data-lucide="shopping-bag"></i><span
+                        class="cart-count">0</span></a>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobile-menu">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#new-arrivals">New Arrivals</a></li>
+                <li><a href="#collections">Collections</a></li>
+                <li><a href="#best-sellers">Best Seller</a></li>
+                <li><a href="#offers">Offers</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 2. Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-image-container">
+            <img src="assets/images/hero_img.png" alt="Fashion model wearing MISSORA" class="hero-img" loading="lazy">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content fade-up-anim">
+            <h1 class="hero-title">MISSORA</h1>
+            <p class="hero-subtitle">Wear Your Confidence.</p>
+            <a href="#collections" class="btn btn-primary">Shop Now</a>
+        </div>
+    </header>
+
+    <!-- 3. Category Section -->
+    <section id="collections" class="section categories-section">
+        <div class="container section-header fade-up-anim">
+            <h2 class="section-title">Shop by Category</h2>
+        </div>
+        <div class="container category-grid">
+            <a href="#" class="category-card fade-up-anim delay-1">
+                <img src="assets/images/cat_dresses.png" alt="Dresses" loading="lazy">
+                <div class="category-overlay">
+                    <h3 class="category-name">Dresses</h3>
+                </div>
+            </a>
+            <a href="#" class="category-card fade-up-anim delay-2">
+                <img src="assets/images/cat_tops.png" alt="Tops" loading="lazy">
+                <div class="category-overlay">
+                    <h3 class="category-name">Tops</h3>
+                </div>
+            </a>
+            <a href="#" class="category-card fade-up-anim delay-3">
+                <img src="assets/images/cat_ethnic.png" alt="Ethnic Wear" loading="lazy">
+                <div class="category-overlay">
+                    <h3 class="category-name">Ethnic Wear</h3>
+                </div>
+            </a>
+            <a href="#" class="category-card fade-up-anim delay-4">
+                <img src="assets/images/cat_casual.png" alt="Casual Wear" loading="lazy">
+                <div class="category-overlay">
+                    <h3 class="category-name">Casual Wear</h3>
+                </div>
+            </a>
+            <a href="#" class="category-card fade-up-anim delay-5">
+                <img src="assets/images/cat_accessories.png" alt="Accessories" loading="lazy">
+                <div class="category-overlay">
+                    <h3 class="category-name">Accessories</h3>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- 4. New Arrivals -->
+    <section id="new-arrivals" class="section new-arrivals-section bg-beige">
+        <div class="container section-header fade-up-anim">
+            <h2 class="section-title">New Arrivals</h2>
+            <a href="#" class="view-all-link">View All</a>
+        </div>
+        <div class="container product-grid">
+            <!-- Product 1 -->
+            <div class="product-card fade-up-anim delay-1">
+                <div class="product-image-wrapper">
+                    <span class="discount-badge">-15%</span>
+                    <img src="assets/images/prod1_front.png" class="product-img-front" alt="Product" loading="lazy">
+                    <img src="assets/images/prod1_back.png" class="product-img-back" alt="Product Hover" loading="lazy">
+                    <button class="wishlist-btn" aria-label="Add to wishlist"><i data-lucide="heart"></i></button>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Olive Silk Slip Dress</h3>
+                    <div class="product-price">
+                        <span class="current-price">₹4,250</span>
+                        <span class="old-price">₹5,000</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Product 2 -->
+            <div class="product-card fade-up-anim delay-2">
+                <div class="product-image-wrapper">
+                    <img src="assets/images/prod2_front.png" class="product-img-front" alt="Product" loading="lazy">
+                    <img src="assets/images/prod2_back.png" class="product-img-back" alt="Product Hover" loading="lazy">
+                    <button class="wishlist-btn" aria-label="Add to wishlist"><i data-lucide="heart"></i></button>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Structured Beige Blazer</h3>
+                    <div class="product-price">
+                        <span class="current-price">₹6,500</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Product 3 -->
+            <div class="product-card fade-up-anim delay-3">
+                <div class="product-image-wrapper">
+                    <span class="discount-badge">-20%</span>
+                    <img src="assets/images/prod3_front.png" class="product-img-front" alt="Product" loading="lazy">
+                    <img src="assets/images/prod3_back.png" class="product-img-back" alt="Product Hover" loading="lazy">
+                    <button class="wishlist-btn" aria-label="Add to wishlist"><i data-lucide="heart"></i></button>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Ribbed Knit Midi Skirt</h3>
+                    <div class="product-price">
+                        <span class="current-price">₹2,800</span>
+                        <span class="old-price">₹3,500</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Product 4 -->
+            <div class="product-card fade-up-anim delay-4">
+                <div class="product-image-wrapper">
+                    <img src="assets/images/prod4_front.png" class="product-img-front" alt="Product" loading="lazy">
+                    <img src="assets/images/prod4_back.png" class="product-img-back" alt="Product Hover" loading="lazy">
+                    <button class="wishlist-btn" aria-label="Add to wishlist"><i data-lucide="heart"></i></button>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Minimalist Trench Coat</h3>
+                    <div class="product-price">
+                        <span class="current-price">₹8,990</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Deal of the Day -->
+    <section class="section deal-section">
+        <div class="container deal-container">
+            <div class="deal-content fade-up-anim">
+                <span class="deal-tag">Deal of the Day</span>
+                <h2 class="deal-title">Signature Olive Collection</h2>
+                <div class="countdown" id="countdown">
+                    <div class="time-box"><span id="hours">12</span><small>Hours</small></div>
+                    <div class="time-box"><span id="minutes">45</span><small>Mins</small></div>
+                    <div class="time-box"><span id="seconds">30</span><small>Secs</small></div>
+                </div>
+                <h3 class="product-name">Pleated Satin Trousers</h3>
+                <div class="product-price deal-price">
+                    <span class="current-price">₹3,200</span>
+                    <span class="old-price">₹4,500</span>
+                    <span class="discount-badge inline">-28%</span>
+                </div>
+                <a href="#" class="btn btn-secondary">Shop Deal</a>
+            </div>
+            <div class="deal-image fade-up-anim delay-2">
+                <img src="assets/images/deal_img.png" alt="Deal of the day product" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Best Sellers -->
+    <section id="best-sellers" class="section best-sellers-section">
+        <div class="container section-header fade-up-anim">
+            <h2 class="section-title">Best Sellers</h2>
+        </div>
+        <div class="container product-grid">
+            <!-- Product 5 -->
+            <div class="product-card fade-up-anim delay-1">
+                <div class="product-image-wrapper">
+                    <span class="trending-badge">Trending</span>
+                    <img src="assets/images/prod1_front.png" class="product-img-front" alt="Product" loading="lazy">
+                    <img src="assets/images/prod1_back.png" class="product-img-back" alt="Product Hover" loading="lazy">
+                    <button class="wishlist-btn" aria-label="Add to wishlist"><i data-lucide="heart"></i></button>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Classic Black Turtleneck</h3>
+                    <div class="product-price">
+                        <span class="current-price">₹2,499</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Product 6 -->
+            <div class="product-card fade-up-anim delay-2">
+                <div class="product-image-wrapper">
+                    <span class="trending-badge">Hot</span>
+                    <img src="assets/images/prod2_front.png" class="product-img-front" alt="Product" loading="lazy">
+                    <img src="assets/images/prod2_back.png" class="product-img-back" alt="Product Hover" loading="lazy">
+                    <button class="wishlist-btn" aria-label="Add to wishlist"><i data-lucide="heart"></i></button>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Wide Leg Linen Pants</h3>
+                    <div class="product-price">
+                        <span class="current-price">₹3,800</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Product 7 -->
+            <div class="product-card fade-up-anim delay-3">
+                <div class="product-image-wrapper">
+                    <img src="assets/images/prod3_front.png" class="product-img-front" alt="Product" loading="lazy">
+                    <img src="assets/images/prod3_back.png" class="product-img-back" alt="Product Hover" loading="lazy">
+                    <button class="wishlist-btn" aria-label="Add to wishlist"><i data-lucide="heart"></i></button>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Elegant Evening Blouse</h3>
+                    <div class="product-price">
+                        <span class="current-price">₹4,100</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Product 8 -->
+            <div class="product-card fade-up-anim delay-4">
+                <div class="product-image-wrapper">
+                    <img src="assets/images/prod4_front.png" class="product-img-front" alt="Product" loading="lazy">
+                    <img src="assets/images/prod4_back.png" class="product-img-back" alt="Product Hover" loading="lazy">
+                    <button class="wishlist-btn" aria-label="Add to wishlist"><i data-lucide="heart"></i></button>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Belted Midi Wrap Dress</h3>
+                    <div class="product-price">
+                        <span class="current-price">₹5,400</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Brand Story Section -->
+    <section class="section story-section bg-beige">
+        <div class="container story-container">
+            <div class="story-image fade-up-anim">
+                <img src="assets/images/story_img.png" alt="The Story of MISSORA" loading="lazy">
+            </div>
+            <div class="story-content fade-up-anim delay-2">
+                <h2 class="story-title">The Story of MISSORA</h2>
+                <p class="story-text">Born from a passion for elegant minimalism, MISSORA is more than a fashion brand.
+                    We design pieces that empower the modern woman, blending premium fabrics with timeless silhouettes.
+                    Every stitch, every fold, every hue is carefully chosen to echo your inner confidence.</p>
+                <p class="story-text">Embrace luxury that feels effortless.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Offer Banner -->
+    <section id="offers" class="offer-banner">
+        <div class="offer-content fade-up-anim">
+            <h2>Flat 50% OFF on First Order</h2>
+            <p>Free Delivery above ₹999</p>
+            <a href="#collections" class="btn btn-primary">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- 9. Trending Section -->
+    <section class="section trending-section">
+        <div class="container section-header fade-up-anim">
+            <h2 class="section-title">Trending Styles</h2>
+            <p class="section-subtitle">Curated looks for the season.</p>
+        </div>
+        <div class="container trending-scroller fade-up-anim delay-1">
+            <div class="trending-item">
+                <img src="assets/images/prod2_front.png" alt="Trending 1" loading="lazy">
+                <div class="trending-overlay">
+                    <span>Power Suits</span>
+                </div>
+            </div>
+            <div class="trending-item">
+                <img src="assets/images/prod1_front.png" alt="Trending 2" loading="lazy">
+                <div class="trending-overlay">
+                    <span>Monochrome Magic</span>
+                </div>
+            </div>
+            <div class="trending-item">
+                <img src="assets/images/prod3_front.png" alt="Trending 3" loading="lazy">
+                <div class="trending-overlay">
+                    <span>Satin Elegance</span>
+                </div>
+            </div>
+            <div class="trending-item">
+                <img src="assets/images/prod4_front.png" alt="Trending 4" loading="lazy">
+                <div class="trending-overlay">
+                    <span>Minimalist Basics</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. Footer -->
+    <footer id="contact" class="footer">
+        <div class="container footer-container">
+            <!-- Brand Column -->
+            <div class="footer-col brand-col">
+                <h3 class="footer-logo">MISSORA</h3>
+                <p>Premium minimal luxury fashion for the modern, confident woman.</p>
+                <div class="newsletter">
+                    <form id="newsletter-form">
+                        <input type="email" placeholder="Enter your email" required aria-label="Email for newsletter">
+                        <button type="submit" aria-label="Subscribe"><i data-lucide="arrow-right"></i></button>
+                    </form>
+                </div>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+                    <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+                    <a href="#" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+                </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="footer-col">
+                <h4 class="footer-heading">Customer Care</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Order Tracking</a></li>
+                    <li><a href="#">Return Policy</a></li>
+                    <li><a href="#">Shipping Policy</a></li>
+                    <li><a href="#">FAQs</a></li>
+                </ul>
+            </div>
+
+            <!-- About -->
+            <div class="footer-col">
+                <h4 class="footer-heading">About</h4>
+                <ul class="footer-links">
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Store Locator</a></li>
+                    <li><a href="#">Careers</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact -->
+            <div class="footer-col">
+                <h4 class="footer-heading">Contact Us</h4>
+                <ul class="footer-links contact-info">
+                    <li><i data-lucide="map-pin"></i> 123 Fashion Avenue, NY 10001</li>
+                    <li><i data-lucide="phone"></i> +1 (800) 123-4567</li>
+                    <li><i data-lucide="mail"></i> hello@missora.com</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 MISSORA. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>
